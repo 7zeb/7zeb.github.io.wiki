@@ -6,6 +6,7 @@ The Minor Upload Boom (also known as the 1st Fall Upload Boom) was a period of i
 
 ## Videos that happened
 Here are the following videos that came out during this time.
+
 [How to install Windows Server 2003 (November 22, 2024)](https://www.youtube.com/watch?v=1TFYMvLJdcw)
 
 [Upgrading from Windows 2000 to XP (November 23, 2024)](https://www.youtube.com/watch?v=CIS6IgVGJ9g)
