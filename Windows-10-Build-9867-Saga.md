@@ -15,3 +15,6 @@ In Part 2, 7Zeb tries installing the OS in Virtualbox and is able to explore the
 [Exploring Windows 10 Build 9867 Part 1 Where Everything Goes Wrong](https://youtu.be/eaLtO6THxPo)
 
 ["It actually works" - Exploring Windows 10 Build 9867 Part 2 (REUPLOAD)](https://youtu.be/cZgr-AgNiWk)
+
+## Why Part 2 is a re-upload
+Part 2 is a re upload because the original got deleted due to 7Zeb accidentally leaving his background music unmounted while recording.
