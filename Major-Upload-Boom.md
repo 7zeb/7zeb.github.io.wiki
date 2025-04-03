@@ -5,7 +5,7 @@ In sections 7Zeb Events, 7Zeb Booms, 2024, 2025
 The Major Upload Boom (also known as the 1st Winter Upload Boom) was a period of increased activity on 7Zeb's YouTube channel, it took place from December 20, 2024 - January 6, 2025.
 
 ## How it happened
-The event was a direct successor to the [Minor Upload Boom](wiki/minor-upload-boom), which took place from November 22 - December 1, 2024.
+The event was a direct successor to the [Minor Upload Boom](minor-upload-boom), which took place from November 22 - December 1, 2024.
 
 On December 17, 2024, preparations we're made for the Major Upload Boom.
 
