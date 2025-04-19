@@ -4,7 +4,7 @@ In sections 7Zeb Events, 7Zeb Booms, 2024
 ***
 The Minor Upload Boom (also known as the 1st Fall Upload Boom) was a period of increased video uploads by 7Zeb, it took place from November 22, 2024 - December 1, 2024.
 
-## Videos that happened
+## Videos that released
 Here are the following videos that came out during this time.
 
 [How to install Windows Server 2003 (November 22, 2024)](https://www.youtube.com/watch?v=1TFYMvLJdcw)
